@@ -1,0 +1,11 @@
+# 3ds Max Wavefront JFSQ Exporter v0.99 - (c)2007 guruware
+# File Created: 11.02.2024 20:13:26
+
+newmtl wire_087225087
+	Kd 0 0 0  # 中等反射率，用于模拟金属或复合材料的红外反射
+	Ks 0 0 0
+	Ke 0.008 0.008 0.008  # 适合模拟较高的热辐射
+	Tr 0.0
+	d 1.0
+	Ni 1.0
+	illum 0
